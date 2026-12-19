@@ -165,54 +165,45 @@ export const IntroScreen: React.FC<IntroScreenProps> = ({ onEnter, reducedMotion
           transition={{ duration: 1, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
           className="my-2 flex flex-col items-center"
         >
-          <h1 className="flex flex-col items-center justify-center leading-[1.06] sm:flex-row sm:flex-wrap sm:gap-x-5">
-            <span
-              className="font-display font-couple-burgundy text-[3.3rem] font-extrabold tracking-tight sm:text-7xl md:text-[5rem]"
-              style={{ fontFamily: '"Playfair Display", "Cormorant Garamond", Georgia, serif' }}
-            >
-              {weddingConfig.groom.shortName}
-            </span>
-            <span
-              className="my-1.5 inline-flex items-center gap-2.5 sm:my-0 sm:self-center"
-              aria-hidden="true"
-            >
-              <span className="h-px w-5 bg-gradient-to-r from-transparent to-gold-champagne/80 sm:hidden" />
+          <h1 className="flex flex-col items-center justify-center gap-1 leading-[1.1] sm:gap-2">
+            <span className="inline-flex items-baseline justify-center gap-2 whitespace-nowrap sm:gap-3.5">
               <span
-                className="font-gold-ampersand text-2xl italic font-semibold tracking-wider sm:text-4xl md:text-[2.6rem] lowercase"
+                className="font-display font-couple-burgundy text-[clamp(2.35rem,10vw,4rem)] font-extrabold tracking-tight md:text-[4.6rem]"
+                style={{ fontFamily: '"Playfair Display", "Cormorant Garamond", Georgia, serif' }}
+              >
+                <span className="mr-1.5 inline-block align-baseline text-[0.46em] font-semibold tracking-wide sm:mr-2">
+                  MR.
+                </span>
+                {weddingConfig.groom.shortName}
+              </span>
+              <span
+                className="font-gold-ampersand text-[clamp(1.35rem,5.4vw,2.3rem)] italic font-semibold tracking-wider lowercase md:text-[2.6rem]"
                 style={{ fontFamily: '"Cormorant Garamond", Georgia, serif' }}
+                aria-hidden="true"
               >
                 weds
               </span>
-              <span className="h-px w-5 bg-gradient-to-l from-transparent to-gold-champagne/80 sm:hidden" />
             </span>
             <span
-              className="font-display font-couple-burgundy text-[3.3rem] font-extrabold tracking-tight sm:text-7xl md:text-[5rem]"
+              className="font-display font-couple-burgundy whitespace-nowrap text-[clamp(2.45rem,10.4vw,4.15rem)] font-extrabold tracking-tight md:text-[4.75rem]"
               style={{ fontFamily: '"Playfair Display", "Cormorant Garamond", Georgia, serif' }}
             >
+              <span className="mr-1.5 inline-block align-baseline text-[0.46em] font-semibold tracking-wide sm:mr-2">
+                Miss
+              </span>
               {weddingConfig.bride.shortName}
             </span>
           </h1>
           <span className="sr-only">
-            {weddingConfig.groom.shortName} weds {weddingConfig.bride.shortName}
+            MR. {weddingConfig.groom.shortName} weds Miss {weddingConfig.bride.shortName}
           </span>
         </motion.div>
 
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.75, delay: 0.62 }}
-          className="mt-4 flex flex-col items-center justify-center gap-0.5 font-serif text-base font-medium tracking-wide text-ink-muted sm:flex-row sm:gap-2 sm:text-xl"
-        >
-          <span>{weddingConfig.groom.fullName}</span>
-          <span className="hidden text-gold-champagne sm:inline">•</span>
-          <span>{weddingConfig.bride.fullName}</span>
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.75, delay: 0.74 }}
-          className="mt-5 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-gold-champagne/45 bg-blush-50/90 px-4 py-1.5 font-sans text-xs font-medium tracking-wider text-rose-plum"
+          transition={{ duration: 0.75, delay: 0.65 }}
+          className="mt-6 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-gold-champagne/45 bg-blush-50/90 px-4 py-1.5 font-sans text-xs font-medium tracking-wider text-rose-plum"
         >
           <CalendarDays className="h-3.5 w-3.5 text-gold-antique" />
           <span>{weddingConfig.dateDisplay}</span>

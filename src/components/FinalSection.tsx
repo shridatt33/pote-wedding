@@ -104,9 +104,9 @@ export const FinalSection: React.FC<FinalSectionProps> = ({ onReplayIntro }) => 
         </motion.p>
 
         <p className="mt-7 flex flex-wrap items-center justify-center gap-3 font-serif text-2xl font-semibold text-rose-plum sm:text-3xl">
-          <span>{weddingConfig.groom.shortName}</span>
+          <span>MR. {weddingConfig.groom.shortName}</span>
           <Heart className="h-5 w-5 fill-blush-400 text-rose-silk" />
-          <span>{weddingConfig.bride.shortName}</span>
+          <span>Miss {weddingConfig.bride.shortName}</span>
         </p>
 
         <p className="mt-2 font-sans text-xs font-medium uppercase tracking-[0.26em] text-gold-deep">

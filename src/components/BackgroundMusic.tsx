@@ -142,8 +142,8 @@ export const BackgroundMusic = React.forwardRef<BackgroundMusicHandle, Backgroun
       <>
         {/* Globally mounted native HTML5 <audio> element — never unmounts across sections */}
         <audio ref={audioRef} loop preload="auto" playsInline aria-hidden="true">
-          <source src="/music/reunited.aac" type="audio/aac" />
-          <source src="/music/reunited.aac" />
+          <source src="/music/reunited.mp3" type="audio/mpeg" />
+          <source src="/music/reunited.mp3" />
         </audio>
 
         {/* Subtle Floating Circular Music Toggle Button */}

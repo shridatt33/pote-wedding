@@ -44,11 +44,11 @@ function calculateTimeLeft(): TimeLeft {
 const pad = (n: number) => String(n).padStart(2, '0');
 
 const CALENDAR_EVENT = {
-  title: "Ashish & Shweta's Wedding",
+  title: "MR. Ashish & Miss Shweta's Wedding",
   location:
-    'Sailila Garden Mangal Karyalay, Narayan Gaon Road, Alephata, Tal. Junnar, Dist. Pune',
+    'Sailila Garden Mangal Karyalay, Pune - Nashik Road, Alephata, Tal. Junnar, Dist. Pune 412411',
   description:
-    'Shubh Vivah Sohala of Ashish & Shweta. We look forward to celebrating with you!',
+    'Wedding Ceremony of MR. Ashish & Miss Shweta. We look forward to celebrating with you!',
   // Wednesday, 30 December 2026, 6:31 PM - 9:31 PM IST (UTC+05:30)
   startUtc: '20261230T130100Z',
   endUtc: '20261230T160100Z',
@@ -669,8 +669,8 @@ export const CountdownSection: React.FC = () => {
                     Happily Celebrated!
                   </p>
                   <p className="mt-2 font-serif text-lg italic text-ink-muted">
-                    Thank you for blessing {weddingConfig.groom.shortName} &amp;{' '}
-                    {weddingConfig.bride.shortName} with your love and presence.
+                    Thank you for blessing MR. {weddingConfig.groom.shortName} &amp;{' '}
+                    Miss {weddingConfig.bride.shortName} with your love and presence.
                   </p>
                 </div>
               ) : (

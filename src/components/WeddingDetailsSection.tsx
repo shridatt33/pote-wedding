@@ -132,7 +132,7 @@ export const WeddingDetailsSection: React.FC = () => {
             }}
           >
             <iframe
-              title="Map showing Sailila Garden Mangal Karyalay, Narayan Gaon Road, Alephata, Tal. Junnar, Dist. Pune"
+              title="Map showing Sailila Garden Mangal Karyalay, Pune - Nashik Road, Alephata, Tal. Junnar, Dist. Pune 412411"
               src={weddingConfig.venue.embedUrl}
               width="100%"
               height="100%"

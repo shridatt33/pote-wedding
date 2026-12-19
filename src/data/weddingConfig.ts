@@ -36,12 +36,12 @@ export interface WeddingConfig {
 }
 
 export const weddingConfig: WeddingConfig = {
-  occasionTitle: 'Shubh Vivah Sohala',
+  occasionTitle: 'Wedding Ceremony',
   monogram: 'A & S',
-  headerSubtitle: 'Shubh Vivah Sohala',
+  headerSubtitle: 'Wedding Ceremony',
   groom: {
     roleLabel: 'The Groom',
-    fullName: 'Chiranjeev Ashish Pote',
+    fullName: 'MR. Ashish Pote',
     shortName: 'Ashish',
     familyHeading: "Groom's Family",
     familyLines: [
@@ -52,7 +52,7 @@ export const weddingConfig: WeddingConfig = {
   },
   bride: {
     roleLabel: 'The Bride',
-    fullName: 'Chi. Sau. Ka. Shweta Pingale',
+    fullName: 'Miss Shweta Pingale',
     shortName: 'Shweta',
     familyHeading: "Bride's Family",
     familyLines: [
@@ -66,14 +66,14 @@ export const weddingConfig: WeddingConfig = {
   timeDisplay: '6:31 PM',
   invitationHeading: 'Cordial Invitation',
   invitationParagraphs: [
-    'With the blessings of our elders, the Pote family cordially invites all relatives, friends and well-wishers to celebrate the beautiful wedding ceremony of Ashish and Shweta.',
+    'With the blessings of our elders, the Pote family cordially invites all relatives, friends and well-wishers to celebrate the beautiful wedding ceremony of MR. Ashish and Miss Shweta.',
     'Your gracious presence and blessings will make this occasion even more special.',
   ],
   hostsLine: 'With Warm Regards, The Pote Family',
   venue: {
     name: 'Sailila Garden Mangal Karyalay',
-    addressLines: ['Narayan Gaon Road, Alephata,', 'Tal. Junnar, Dist. Pune.'],
-    fullAddress: 'Sailila Garden Mangal Karyalay, Narayan Gaon Road, Alephata, Tal. Junnar, Dist. Pune.',
+    addressLines: ['Pune - Nashik Road, Alephata,', 'Tal. Junnar, Dist. Pune 412411'],
+    fullAddress: 'Sailila Garden Mangal Karyalay, Pune - Nashik Road, Alephata, Tal. Junnar, Dist. Pune 412411',
     mapsUrl:
       'https://www.google.com/maps/dir/?api=1&destination=Sailila+Garden+Mangal+Karyalay%2C+Narayan+Gaon+Road%2C+Alephata%2C+Tal.+Junnar%2C+Dist.+Pune',
     embedUrl:
