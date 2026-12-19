@@ -41,8 +41,8 @@ export const weddingConfig: WeddingConfig = {
   headerSubtitle: 'Shubh Vivah Sohala',
   groom: {
     roleLabel: 'The Groom',
-    fullName: 'Chiranjeev Aashish Pote',
-    shortName: 'Aashish',
+    fullName: 'Chiranjeev Ashish Pote',
+    shortName: 'Ashish',
     familyHeading: "Groom's Family",
     familyLines: [
       'Grandson of Shri. Shivaji Bhikaji Pote, and eldest son of Smt. Vrushali and Shri. Navnath Shivaji Pote.',
@@ -66,7 +66,7 @@ export const weddingConfig: WeddingConfig = {
   timeDisplay: '6:31 PM',
   invitationHeading: 'Cordial Invitation',
   invitationParagraphs: [
-    'With the blessings of our elders, the Pote family cordially invites all relatives, friends and well-wishers to celebrate the beautiful wedding ceremony of Aashish and Shweta.',
+    'With the blessings of our elders, the Pote family cordially invites all relatives, friends and well-wishers to celebrate the beautiful wedding ceremony of Ashish and Shweta.',
     'Your gracious presence and blessings will make this occasion even more special.',
   ],
   hostsLine: 'With Warm Regards, The Pote Family',

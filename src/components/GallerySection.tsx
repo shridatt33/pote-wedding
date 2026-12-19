@@ -53,7 +53,7 @@ export const GallerySection: React.FC = () => {
         >
           <p className="inline-flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-[0.28em] text-gold-deep">
             <Camera className="h-3.5 w-3.5 text-rose-silk" />
-            <span>Aashish &amp; Shweta</span>
+            <span>Ashish &amp; Shweta</span>
           </p>
           <h2
             className="font-display font-couple-burgundy mt-3 text-4xl font-bold sm:text-5xl"

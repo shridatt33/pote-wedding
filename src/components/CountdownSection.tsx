@@ -44,11 +44,11 @@ function calculateTimeLeft(): TimeLeft {
 const pad = (n: number) => String(n).padStart(2, '0');
 
 const CALENDAR_EVENT = {
-  title: "Aashish & Shweta's Wedding",
+  title: "Ashish & Shweta's Wedding",
   location:
     'Sailila Garden Mangal Karyalay, Narayan Gaon Road, Alephata, Tal. Junnar, Dist. Pune',
   description:
-    'Shubh Vivah Sohala of Aashish & Shweta. We look forward to celebrating with you!',
+    'Shubh Vivah Sohala of Ashish & Shweta. We look forward to celebrating with you!',
   // Wednesday, 30 December 2026, 6:31 PM - 9:31 PM IST (UTC+05:30)
   startUtc: '20261230T130100Z',
   endUtc: '20261230T160100Z',
